@@ -799,184 +799,6 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/panico-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
-  <programme start="20261216010000 -0600" stop="20261216013000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Estatus</title>
-  </programme>
-  <programme start="20261216013000 -0600" stop="20261216030000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Infomerciales</title>
-  </programme>
-  <programme start="20261216030000 -0600" stop="20261216040000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Cronicas</title>
-  </programme>
-  <programme start="20261216040000 -0600" stop="20261216043000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Infomerciales</title>
-  </programme>
-  <programme start="20261216043000 -0600" stop="20261216050000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Especial de R.T.C</title>
-  </programme>
-  <programme start="20261216050000 -0600" stop="20261216060000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Infomerciales</title>
-  </programme>
-  <programme start="20261216060000 -0600" stop="20261216063000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">PJ Masks: Héroes en Pijamas</title>
-    <desc lang="es">Tres niños de 6 años que viven una vida normal durante el día se convierten en superhéroes por la noche, luchando contra el crimen como un equipo conocido como PJ Masks.</desc>
-    <credits>
-      <director>Christian De Vita</director>
-      <director>Wilson Dos Santos</director>
-      <writer>Romuald Racioppo</writer>
-      <producer>Guillaume Hellouin</producer>
-      <producer>Corinne Kouper</producer>
-      <composer>Eric Renwart</composer>
-      <composer>David Freedman</composer>
-    </credits>
-    <date>2015</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/pj_masks_heroes_en_pijamas.jpg" />
-    <country lang="es">Francia</country>
-    <rating system="MX">
-      <value>TV-PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>6.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261216063000 -0600" stop="20261216070000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Peppa Pig</title>
-    <desc lang="es">Peppa es una cerdita adorable y descarada que vive con su Mamá, Papá y su hermano pequeño George. Las cosas favoritas de Peppa incluyen jugar, vestirse, pasar el día y saltar en charcos de lodo. Sus aventuras siempre terminan felices con fuertes risas.</desc>
-    <credits>
-      <director>Mark Baker</director>
-      <director>Neville Astley</director>
-      <writer>Mark Baker</writer>
-      <writer>Neville Astley</writer>
-      <producer>Phil Davies</producer>
-    </credits>
-    <date>2004</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/peppa.jpg" />
-    <rating system="MX">
-      <value>TV-PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>6.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261216070000 -0600" stop="20261216073000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Bebés llorones</title>
-  </programme>
-  <programme start="20261216073000 -0600" stop="20261216080000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Bely y Beto</title>
-  </programme>
-  <programme start="20261216080000 -0600" stop="20261216083000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">El reino de las rimas</title>
-  </programme>
-  <programme start="20261216083000 -0600" stop="20261216090000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Masha y el Oso</title>
-    <desc lang="es">La vida de un oso cambia para siempre cuando conoce a Masha, una niña muy traviesa que apenas puede quedarse quieta debido a su energía infinita. Al principio no puede soportarla, pero a media que pasa el tiempo se da cuenta de que Masha necesita su cuidado y atención.</desc>
-    <credits>
-      <director>Oleg Užinov</director>
-      <writer>Oleg Kuzukov</writer>
-      <producer>Oleg Kuzovkov</producer>
-      <producer>Dmitrij Lovejko</producer>
-    </credits>
-    <date>2007</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/masha_y_el_oso.jpg" />
-    <rating system="MX">
-      <value>TV-PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261216090000 -0600" stop="20261216100000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Los Pitufos</title>
-  </programme>
-  <programme start="20261216100000 -0600" stop="20261216113000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Las aventuras del Gato</title>
-  </programme>
-  <programme start="20261216113000 -0600" stop="20261216130000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">The Loud House</title>
-    <desc lang="es">¿Alguna vez te has preguntado cómo es crecer en una gran familia? Lincoln Loud, de 11 años, ofrece a los espectadores una mirada interna sobre cómo sobrevivir al caos de una gran familia, ¡especialmente como el único niño con diez hermanas!</desc>
-    <credits>
-      <director>Chris Savino</director>
-      <director>Kyle Marshall</director>
-      <writer>Chris Savino</writer>
-      <producer>Karen Malach</producer>
-    </credits>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Corto</category>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/the_loud_house.jpg" />
-    <rating system="MX">
-      <value>TV-PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261216130000 -0600" stop="20261216143000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Miraculous Ladybug</title>
-  </programme>
-  <programme start="20261216143000 -0600" stop="20261216153000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Bob Esponja</title>
-    <desc lang="es">Bob Esponja, la serie animada de televisión creada por el biólogo marino Stephen Hillenburg. Donde Bob vive en la ciudad submarina “Fondo de Bikini”.La serie animada de.</desc>
-    <credits>
-      <actor>Tom Kenny</actor>
-      <actor>Bill Faberbakke</actor>
-      <actor>Rodger Bumpass</actor>
-      <writer>Stephen Hillenburg</writer>
-    </credits>
-    <date>1999</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Infantil</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/bob_esponja.png" />
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261216153000 -0600" stop="20261216161500 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">El chavo animado</title>
-  </programme>
-  <programme start="20261216161500 -0600" stop="20261216183000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Lo que una chica quiere</title>
-  </programme>
-  <programme start="20261216183000 -0600" stop="20261216203000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">El invencible</title>
-  </programme>
-  <programme start="20261216203000 -0600" stop="20261216220000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Me caigo de risa</title>
-  </programme>
-  <programme start="20261216220000 -0600" stop="20261216233000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">La ley y el orden UVE</title>
-  </programme>
-  <programme start="20261216233000 -0600" stop="20261217000000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Contacto deportivo
-En Vivo</title>
-  </programme>
-  <programme start="20261217000000 -0600" stop="20261217030000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Infomerciales</title>
-  </programme>
   <programme start="20261217030000 -0600" stop="20261217033000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Cronicas</title>
   </programme>
@@ -1127,18 +949,17 @@ En Vivo</title>
   <programme start="20261217153000 -0600" stop="20261217163000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">El chavo animado</title>
   </programme>
-  <programme start="20261217163000 -0600" stop="20261217195500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+  <programme start="20261217163000 -0600" stop="20261217183000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Un instante en Nueva York</title>
   </programme>
-  <programme start="20261217195500 -0600" stop="20261217220000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Cruz Azul vs. Guadalajara</title>
-    <desc lang="es">Desde el estadio “Azul”, ubicado en la ciudad de México, se enfrentan los equipos Cruz Azul Fútbol Club versus Club Deportivo Guadalajara.</desc>
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/cruz_azul_vs_guadalajara.png" />
+  <programme start="20261217183000 -0600" stop="20261217203000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Mi papá y nuestro mundo</title>
   </programme>
-  <programme start="20261217220000 -0600" stop="20261217233000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Curva peligrosa</title>
+  <programme start="20261217203000 -0600" stop="20261217223000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Me caigo de risa</title>
+  </programme>
+  <programme start="20261217223000 -0600" stop="20261217233000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">La ley y el orden UVE</title>
   </programme>
   <programme start="20261217233000 -0600" stop="20261218000000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Contacto deportivo
@@ -1274,7 +1095,10 @@ En Vivo</title>
       <value>7.0</value>
     </star-rating>
   </programme>
-  <programme start="20261218130000 -0600" stop="20261218135500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+  <programme start="20261218130000 -0600" stop="20261218143000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Miraculous Ladybug</title>
+  </programme>
+  <programme start="20261218143000 -0600" stop="20261218153000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Bob Esponja</title>
     <desc lang="es">Bob Esponja, la serie animada de televisión creada por el biólogo marino Stephen Hillenburg. Donde Bob vive en la ciudad submarina “Fondo de Bikini”.La serie animada de.</desc>
     <credits>
@@ -1294,27 +1118,21 @@ En Vivo</title>
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20261218135500 -0600" stop="20261218160000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Elche vs. Sevilla</title>
-    <sub-title lang="es">Fútbol LaLiga</sub-title>
-    <desc lang="es">El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
-    <category lang="es">Deporte</category>
-    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/elche_vs_sevilla.png" />
+  <programme start="20261218153000 -0600" stop="20261218175000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Un detective en el kinder</title>
   </programme>
-  <programme start="20261218160000 -0600" stop="20261218161500 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">El chavo animado</title>
-  </programme>
-  <programme start="20261218161500 -0600" stop="20261218181500 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">¡Vamos por las chicas!</title>
-  </programme>
-  <programme start="20261218181500 -0600" stop="20261218203000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Un guardaespaldas escolar</title>
-  </programme>
-  <programme start="20261218203000 -0600" stop="20261218223000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+  <programme start="20261218175000 -0600" stop="20261218195000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Me caigo de risa</title>
   </programme>
-  <programme start="20261218223000 -0600" stop="20261219000000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Terror bajo la tierra 4</title>
+  <programme start="20261218195000 -0600" stop="20261218220000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Monterrey vs. América</title>
+    <desc lang="es">Desde el estadio Tecnológico, ubicado en la ciudad de Monterrey, Nuevo León, se enfrentan los equipos Club de Fútbol Monterrey versus Club de Fútbol América.</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Mexicano</category>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/monterrey_vs_america.png" />
+  </programme>
+  <programme start="20261218220000 -0600" stop="20261219000000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Bromas Que Matan</title>
   </programme>
   <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Infomerciales</title>
@@ -1397,95 +1215,252 @@ En Vivo</title>
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20261219090000 -0600" stop="20261219094500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+  <programme start="20261219090000 -0600" stop="20261219103000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Garfield y Sus Amigos</title>
   </programme>
-  <programme start="20261219094500 -0600" stop="20261219114500 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">3 Ninjas al rescate</title>
+  <programme start="20261219103000 -0600" stop="20261219120000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Hathaways Una Historia Embruj</title>
   </programme>
-  <programme start="20261219114500 -0600" stop="20261219140000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Súper Agente 86</title>
+  <programme start="20261219120000 -0600" stop="20261219134500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Chestnut Héroe Central Park</title>
   </programme>
-  <programme start="20261219140000 -0600" stop="20261219164500 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Misión imposible 2</title>
+  <programme start="20261219134500 -0600" stop="20261219161500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Impacto profundo</title>
   </programme>
-  <programme start="20261219164500 -0600" stop="20261219194500 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Misión Imposible 5</title>
+  <programme start="20261219161500 -0600" stop="20261219183000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Terror en la niebla</title>
   </programme>
-  <programme start="20261219194500 -0600" stop="20261219230000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Misión: Imposible - Repercusión</title>
-    <desc lang="es">En una peligrosa tarea para recuperar el plutonio robado, Ethan Hunt (Tom Cruise) elige salvar a su equipo sobre completar la misión, permitiendo que las armas nucleares caigan en manos de una red mortal de operativos altamente calificados que intentan destruir la civilización. Ahora, con el mundo en riesgo Ethan y su equipo del IMF se ven obligados a convertirse en socios – sin estar convencidos – con el agente de la CIA, August Walker (Henry Cavill) mientras ellos corren contra el tiempo para detener la lluvia nuclear.</desc>
+  <programme start="20261219183000 -0600" stop="20261219210000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Terminator Génesis</title>
+    <desc lang="es">Cuando John Connor (Jason Clarke), envía a Kyle Reese (Jai Courtney) al año de 1984 para proteger a su madre, Sarah Connor (Emilia Clarke) y proteger el futuro de las máquinas, un giro inesperado en la sucesión de eventos generada en la línea del tiempo hace que ahora el pasado de 1984 no sea como el año que fue. Ahora Reese debe trabajar con nuevos aliados desconocidos, incluyendo a un Terminator T-800, el Guardián (Arnold Schwwarzenegger), entre otros enemigos para prevenir que el futuro sea dominado por las máquinas y destruyan la humanidad por completo.</desc>
     <credits>
-      <director>Christopher McQuarrie</director>
-      <actor>Tom Cruise</actor>
-      <actor>Rebecca Ferguson</actor>
-      <actor>Simon Pegg</actor>
-      <actor>Ving Rhames</actor>
-      <actor>Michelle Monaghan</actor>
-      <actor>Alec Baldwin</actor>
-      <actor>Sean Harris</actor>
-      <actor>Henry Cavill</actor>
-      <producer>Tom Cruise</producer>
-      <producer>J. J. Abrams</producer>
+      <director>Alan Taylor</director>
+      <actor>Arnold Schwarzenegger</actor>
+      <actor>Jason Clarke</actor>
+      <actor>Emilia Clarke</actor>
+      <actor>Jai Courtney</actor>
+      <actor>Lee Byung-hun</actor>
+      <actor>J. K. Simmons</actor>
+      <producer>David Ellison</producer>
+      <producer>Dana Goldberg</producer>
+      <composer>Lorne Balfe</composer>
     </credits>
-    <date>2018</date>
+    <date>2015</date>
     <category lang="es">Acción</category>
     <category lang="es">Aventura</category>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/mision_imposible_repercusion.jpg" />
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/terminator_genesis.jpg" />
     <rating system="MX">
       <value>PG-13</value>
     </rating>
     <star-rating system="MX">
-      <value>8.0</value>
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219210000 -0600" stop="20261219230000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Venom: Carnage Liberado</title>
+    <desc lang="es">Eddie Brock (Tom Hardy) debe adaptarse a su nueva vida con el simbionte alienígena Venom. Para recuperar su vida, Eddie se propone hacerle una entrevista al asesino en serie Cletus Kasady (Woody Harrelson) antes que reciba la inyección letal, sin saber que Kasady pronto se convertirá en el nuevo anfitrión del simbionte Carnage.</desc>
+    <credits>
+      <director>Andy Serkis</director>
+      <actor>Tom Hardy</actor>
+      <actor>Michelle Williams</actor>
+      <actor>Naomie Harris</actor>
+      <actor>Reid Scott</actor>
+      <actor>Stephen Graham</actor>
+      <actor>Woody Harrelson</actor>
+      <actor>Peggy Lu</actor>
+      <producer>Avi Arad</producer>
+      <producer>Matt Tolmach</producer>
+      <composer>Marco Beltrami</composer>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/venom_carnage_liberado.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
     </star-rating>
   </programme>
   <programme start="20261219230000 -0600" stop="20261220003000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">BOX Televisa</title>
   </programme>
-  <programme start="20261216030000 -0600" stop="20261216033000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Tvc Deportes Al Día</title>
+  <programme start="20261220003000 -0600" stop="20261220043000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Infomerciales</title>
   </programme>
-  <programme start="20261216033000 -0600" stop="20261216050000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Béisbol sin fronteras</title>
+  <programme start="20261220043000 -0600" stop="20261220050000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Especial de R.T.C</title>
   </programme>
-  <programme start="20261216050000 -0600" stop="20261216070000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Rally Highlights</title>
-    <sub-title lang="es">Abu Dhabi Desert Challenge 2023</sub-title>
+  <programme start="20261220050000 -0600" stop="20261220053000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Cronicas</title>
   </programme>
-  <programme start="20261216070000 -0600" stop="20261216080000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Tvc Deportes Total</title>
+  <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Infomerciales</title>
   </programme>
-  <programme start="20261216080000 -0600" stop="20261216110000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Maratón</title>
+  <programme start="20261220060000 -0600" stop="20261220065500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">PJ Masks: Héroes en Pijamas</title>
+    <desc lang="es">Tres niños de 6 años que viven una vida normal durante el día se convierten en superhéroes por la noche, luchando contra el crimen como un equipo conocido como PJ Masks.</desc>
+    <credits>
+      <director>Christian De Vita</director>
+      <director>Wilson Dos Santos</director>
+      <writer>Romuald Racioppo</writer>
+      <producer>Guillaume Hellouin</producer>
+      <producer>Corinne Kouper</producer>
+      <composer>Eric Renwart</composer>
+      <composer>David Freedman</composer>
+    </credits>
+    <date>2015</date>
+    <category lang="es">Animación</category>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Familia</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Caricatura</category>
+    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/pj_masks_heroes_en_pijamas.jpg" />
+    <country lang="es">Francia</country>
+    <rating system="MX">
+      <value>TV-PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
   </programme>
-  <programme start="20261216110000 -0600" stop="20261216140000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Liga Mexicana de Beisbol</title>
+  <programme start="20261220065500 -0600" stop="20261220090000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+    <desc lang="es">Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <category lang="es">Deporte</category>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/rayo_vallecano_vs_malaga.jpg" />
   </programme>
-  <programme start="20261216140000 -0600" stop="20261216160000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Baloncesto Liga ACB</title>
+  <programme start="20261220090000 -0600" stop="20261220103000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">T.U.F.F. Puppy</title>
   </programme>
-  <programme start="20261216160000 -0600" stop="20261216163000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">El Quinto cuarto</title>
+  <programme start="20261220103000 -0600" stop="20261220113000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Las Tortugas Ninja</title>
+    <desc lang="es">¡Conoce a las tortugas ninja mutantes adolescentes, los reptiles más irreverentes del universo! Leonardo, Michelangelo, Raphael y Donatello. Antes fueron pequeñas tortugas de una tienda de mascotas, que tras un accidente son arrojadas a la alcantarilla de la ciudad, donde una formula las transforma en tortugas mutantes. Luchando por el bien contra el malévolo Shredder y su Technodrome, estos atrevidos temerarios amantes de la pizza son un cuarteto divertido y fenomenal.</desc>
+    <credits>
+      <director>Bill Wolf</director>
+      <director>Tony Love</director>
+      <producer>Mark Freedman</producer>
+      <producer>Fred Wolf</producer>
+      <composer>Dennis C. Brown</composer>
+      <composer>Chuck Lorre</composer>
+    </credits>
+    <date>1987</date>
+    <category lang="es">Animación</category>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Familia</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Caricatura</category>
+    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/las_tortugas_ninja.jpg" />
+    <country lang="es">Estados Unidos</country>
+    <rating system="MX">
+      <value>TV-PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
   </programme>
-  <programme start="20261216163000 -0600" stop="20261216180000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Arsenal TV</title>
+  <programme start="20261220113000 -0600" stop="20261220131500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Una Navidad con Daniel</title>
   </programme>
-  <programme start="20261216180000 -0600" stop="20261216200000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Arsenal TV</title>
+  <programme start="20261220131500 -0600" stop="20261220160000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">El hombre araña 2</title>
   </programme>
-  <programme start="20261216200000 -0600" stop="20261216210000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Tvc Deportes Total</title>
+  <programme start="20261220160000 -0600" stop="20261220190000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Spider-Man: Sin Camino a Casa</title>
+    <desc lang="es">Por primera vez en la historia cinematográfica de Spider-Man, se revela la identidad de nuestro amigable héroe vecino, lo que pone sus responsabilidades de superhéroe en conflicto con su vida normal y pone en riesgo a quienes más le importan. Cuando solicita la ayuda del Doctor Strange (Benedict Cumberbatch) para restaurar su secreto, el hechizo abre un agujero en su mundo, liberando a los villanos más poderosos que jamás hayan luchado contra un Hombre Araña en cualquier universo. Ahora, Peter (Tom Holland) tendrá que superar su mayor desafío hasta el momento, que no solo alterará para siempre su propio futuro, si no el futuro del Multiverso.</desc>
+    <credits>
+      <director>Jon Watts</director>
+      <actor>Tom Holland</actor>
+      <actor>Zendaya</actor>
+      <actor>Benedict Cumberbatch</actor>
+      <actor>Jacob Batalon</actor>
+      <actor>Jon Favreau</actor>
+      <actor>Marisa Tomei</actor>
+      <actor>J. B. Smoove</actor>
+      <actor>Benedict Wong</actor>
+      <producer>Kevin Feige</producer>
+      <producer>Amy Pascal</producer>
+      <composer>Michael Giacchino</composer>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/spider-man_sin_camino_a_casa.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
   </programme>
-  <programme start="20261216210000 -0600" stop="20261216230000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Película</title>
+  <programme start="20261220190000 -0600" stop="20261220214500 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Top Gun: Maverick</title>
+    <desc lang="es">Después de más de treinta años de servicio como uno de los mejores aviadores de la Armada, Pete "Maverick" Mitchell (Tom Cruise) está donde pertenece, empujando el sobre como un valiente piloto de pruebas y esquivando escalar de rango que lo pondría en tierra firme. Cuando se encuentra entrenando a un grupo de graduados de Top Gun para una misión especializada que ningún piloto vivo ha visto nunca, Maverick se encuentra con el teniente Bradley Bradshaw (Miles Teller), llamado "Rooster", hijo del difunto amigo de Maverick y Oficial de intercepción de radar teniente Nick Bradshaw, alias "Goose". Frente a un futuro incierto y confrontando a los fantasmas de su pasado, Maverick se ve envuelto en una confrontación con sus propios miedos más profundos, culminando en una misión que exige el sacrificio final de aquellos que serán elegidos para volar.</desc>
+    <credits>
+      <director>Joseph Kosinski</director>
+      <actor>Tom Cruise</actor>
+      <actor>Miles Teller</actor>
+      <actor>Jennifer Connelly</actor>
+      <actor>Jon Hamm</actor>
+      <actor>Glen Powell</actor>
+      <actor>Lewis Pullman</actor>
+      <actor>Ed Harris</actor>
+      <producer>Jerry Bruckheimer</producer>
+      <producer>Tom Cruise</producer>
+      <composer>Harold Faltermeyer</composer>
+      <composer>Hans Zimmer</composer>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/top_gun_maverick.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
   </programme>
-  <programme start="20261216230000 -0600" stop="20261217000000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Baloncesto Liga ACB</title>
-  </programme>
-  <programme start="20261217000000 -0600" stop="20261217010000 -0600" channel="Canal.TVC.Deportes.mx">
-    <title lang="es">Baloncesto Liga ACB</title>
+  <programme start="20261220214500 -0600" stop="20261221000000 -0600" channel="Canal.5.de.México.(XHGC).mx">
+    <title lang="es">Proyecto Géminis</title>
+    <desc lang="es">Henry Brogan (Will Smith), un asesino de élite, que de repente es atacado y perseguido por un misterioso joven operario que aparentemente puede predecir cada uno de sus movimientos.</desc>
+    <credits>
+      <director>Ang Lee</director>
+      <actor>Will Smith</actor>
+      <actor>Mary Elizabeth Winstead</actor>
+      <actor>Clive Owen</actor>
+      <actor>Benedict Wong</actor>
+      <producer>Jerry Bruckheimer</producer>
+      <producer>David Ellison</producer>
+      <composer>Marco Beltrami</composer>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/proyecto_geminis.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>5.0</value>
+    </star-rating>
   </programme>
   <programme start="20261217010000 -0600" stop="20261217020000 -0600" channel="Canal.TVC.Deportes.mx">
     <title lang="es">Tvc Deportes Total</title>
@@ -1658,367 +1633,59 @@ En Vivo</title>
     <title lang="es">Yaquis de Ciudad Obregón vs. Naranjeros de Hermosillo</title>
     <sub-title lang="es">Béisbol Liga Mexicana del Pacífico</sub-title>
   </programme>
-  <programme start="20261216060000 -0500" stop="20261216063000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Inova</title>
-    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVPG</value>
-    </rating>
+  <programme start="20261220000000 -0600" stop="20261220020000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Yaquis de Ciudad Obregón vs. Naranjeros de Hermosillo</title>
+    <sub-title lang="es">Béisbol Liga Mexicana del Pacífico</sub-title>
   </programme>
-  <programme start="20261216063000 -0500" stop="20261216070000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Inova</title>
-    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVPG</value>
-    </rating>
+  <programme start="20261220020000 -0600" stop="20261220030000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">América Bajo Par</title>
   </programme>
-  <programme start="20261216070000 -0500" stop="20261216073000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">PJ Masks: Héroes en pijamas</title>
-    <desc lang="en">Connor, Amaya y Greg se ponen sus pijamas y activan sus amuletos animales, que los llevan a ser sus alter egos durante la noche, embarcándose en aventuras de superhéroes llenas de acción.</desc>
-    <credits>
-      <actor>Jacob Ewaniuk</actor>
-      <actor>Kyle Breitkopf</actor>
-      <actor>Addison Holley</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p12115698_b_v12_cb.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY</value>
-    </rating>
+  <programme start="20261220030000 -0600" stop="20261220050000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">UCAM Murcia vs. Silbö San Pablo Burgos</title>
+    <sub-title lang="es">Baloncesto Liga ACB</sub-title>
   </programme>
-  <programme start="20261216073000 -0500" stop="20261216080000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Peppa Pig</title>
-    <desc lang="en">Peppa, su familia y amigos encarnan valores que sirven de ejemplo a los más pequeños como el amor, la solidaridad, el diálogo familiar entre otros. Unos personajes simpáticos llenos de energía y actividad donde predomina el compañerismo.</desc>
-    <credits>
-      <actor>Amelie Bea Smith</actor>
-      <actor>Richard Ridings</actor>
-      <actor>Morwenna Banks</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p274928_b_v12_aa.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY</value>
-    </rating>
+  <programme start="20261220050000 -0600" stop="20261220080000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Yaquis de Ciudad Obregón vs. Naranjeros de Hermosillo</title>
+    <sub-title lang="es">Béisbol Liga Mexicana del Pacífico</sub-title>
   </programme>
-  <programme start="20261216080000 -0500" stop="20261216083000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Bebés llorones lágrimas mágicas</title>
-    <desc lang="en">Pequeños bebés con grandes personalidades descubren un mundo donde las lágrimas son mágicas y tienen poderes especiales.</desc>
-    <credits>
-      <actor>Oriana Medina</actor>
-      <actor>Kalista Price</actor>
-      <actor>Zoe Robinson</actor>
-    </credits>
-    <category lang="en">Children</category>
-    <category lang="en">Animated</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p16230301_i_s2_ae.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVG</value>
-    </rating>
+  <programme start="20261220080000 -0600" stop="20261220100000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Valencia Basket vs. La Laguna Tenerife</title>
+    <sub-title lang="es">Baloncesto Liga ACB</sub-title>
   </programme>
-  <programme start="20261216083000 -0500" stop="20261216090000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">El show de Bely y Beto</title>
-    <desc lang="en">Bely cuida a Beto, un niño juguetón e hiperactivo, y le enseña cosas buenas y positivas. Un espacio donde todos se divierten y aprenden.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Performing Arts</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p375787_i_s2_aa.jpg" />
-    <previously-shown />
+  <programme start="20261220100000 -0600" stop="20261220120000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Surne Bilbao Basket vs. FC Barcelona</title>
+    <sub-title lang="es">Baloncesto Liga ACB</sub-title>
   </programme>
-  <programme start="20261216090000 -0500" stop="20261216093000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">El reino de las rimas</title>
-    <desc lang="en">Dos mejores amigos encuentran diversión y aventuras en un lugar fantástico lleno de personajes de canciones infantiles.</desc>
-    <credits>
-      <actor>Annabelle Westenholz-smith</actor>
-      <actor>Luke Amis</actor>
-      <actor>Maddie Evans</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p18367439_i_h8_ab.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY</value>
-    </rating>
+  <programme start="20261220120000 -0600" stop="20261220140000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Casademont Zaragoza vs. Real Madrid</title>
+    <sub-title lang="es">Baloncesto Liga ACB</sub-title>
   </programme>
-  <programme start="20261216093000 -0500" stop="20261216100000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Masha y el oso</title>
-    <desc lang="en">Masha es una niña inquieta que explora el mundo. Un buen día, conoce a Oso, un animal de gran corazón que se convierte en su accidental compañero de aventuras.</desc>
-    <credits>
-      <actor>Alina Kukushkina</actor>
-      <actor>Boris Kutnevich</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p794701_b_s2_cf.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY</value>
-    </rating>
+  <programme start="20261220140000 -0600" stop="20261220144500 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">UEFA Champions League Femenina 2026-2027: Sorteo fase liga</title>
   </programme>
-  <programme start="20261216100000 -0500" stop="20261216110000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Los Pitufos</title>
-    <desc lang="en">Las aventuras de unas pequeñas criaturas azules que viven en armonía en un bosque, que tendrán que luchar contra los malvados planes de Gargamel.</desc>
-    <credits>
-      <actor>Don Messick</actor>
-      <actor>Frank Welker</actor>
-      <actor>Michael Bell</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p489690_i_s4_ac.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVG</value>
-    </rating>
+  <programme start="20261220144500 -0600" stop="20261220164500 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Fútbol Femenino UEFA Champions League</title>
+    <sub-title lang="es">FC Bayern München vs. FC Barcelona</sub-title>
   </programme>
-  <programme start="20261216110000 -0500" stop="20261216123000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Las aventuras del Gato con Botas</title>
-    <desc lang="en">El Gato con Botas rescata a la bella princesa Dulcinea de la mano de unos ladrones. El gato acompaña a la princesa a su ciudad natal, donde, sin querer, destroza el conjuro protector, por lo que se verá obligado a proteger a la ciudad.</desc>
-    <credits>
-      <actor>Eric Bauza</actor>
-      <actor>Jayma Mays</actor>
-      <actor>Laraine Newman</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p11401268_b_v8_an.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY</value>
-    </rating>
+  <programme start="20261220164500 -0600" stop="20261220170000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Béisbol: Previa</title>
+    <sub-title lang="es">Lmp</sub-title>
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261216123000 -0500" stop="20261216140000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">The Loud House</title>
-    <desc lang="en">Lincoln tiene 11 años e intenta sobrevivir a la locura de su casa, en la que vive con sus padres y sus diez peculiares hermanas mayores.</desc>
-    <credits>
-      <actor>Grant Palmer</actor>
-      <actor>Catherine Taber</actor>
-      <actor>Liliana Mumy</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p12753730_b_s4_ce.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY7</value>
-    </rating>
+  <programme start="20261220170000 -0600" stop="20261220200000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Yaquis de Ciudad Obregón vs. Naranjeros de Hermosillo</title>
+    <sub-title lang="es">Béisbol Liga Mexicana del Pacífico</sub-title>
   </programme>
-  <programme start="20261216140000 -0500" stop="20261216153000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Miraculous</title>
-    <desc lang="en">En París, Marinette y Adrien parecen estudiantes normales. Sin embargo, ellos son los elegidos para salvar a los habitantes del mal.</desc>
-    <credits>
-      <actor>Cristina Valenzuela</actor>
-      <actor>Bryce Papenbrook</actor>
-      <actor>Mela Lee</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p12274735_b_v8_ab.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY7</value>
-    </rating>
+  <programme start="20261220200000 -0600" stop="20261220220000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Valencia Basket vs. Lenovo Tenerife</title>
+    <sub-title lang="es">Baloncesto Liga ACB</sub-title>
   </programme>
-  <programme start="20261216153000 -0500" stop="20261216163000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Bob Esponja</title>
-    <desc lang="en">Bob, una esponja cuadrada y amarilla que junto a su mejor amigo Patricio tienen muchas aventuras en el Fondo de Bikini, la ciudad en la que viven, en el fondo del mar.</desc>
-    <credits>
-      <actor>Tom Kenny</actor>
-      <actor>Bill Fagerbakke</actor>
-      <actor>Rodger Bumpass</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p184854_b_h8_bf.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY7</value>
-    </rating>
+  <programme start="20261220220000 -0600" stop="20261220230000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Yaquis de Ciudad Obregón vs. Naranjeros de Hermosillo</title>
+    <sub-title lang="es">Béisbol Liga Mexicana del Pacífico</sub-title>
   </programme>
-  <programme start="20261216163000 -0500" stop="20261216171500 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">El Chavo Animado</title>
-    <desc lang="en">Después de más de 30 años de entretenimiento para grandes y pequeños con la serie "El Chavo del 8," Roberto Gómez Bolaños (mejor conocido como "Chespirito"), trae la versión animada de este famoso programa.</desc>
-    <credits>
-      <actor>Jesus Guzmán</actor>
-      <actor>Sebastián Llapur</actor>
-      <actor>Erica Edwards</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p230487_b_v12_an.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY</value>
-    </rating>
-  </programme>
-  <programme start="20261216171500 -0500" stop="20261216193000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Lo que una chica quiere</title>
-    <desc lang="en">Accidentalmente, una descarga eléctrica otorga a un publicista machista la habilidad de leer la mente de las mujeres.</desc>
-    <credits>
-      <actor>Mel Gibson</actor>
-      <actor>Helen Hunt</actor>
-      <actor>Marisa Tomei</actor>
-    </credits>
-    <date>2000</date>
-    <category lang="en">Movies</category>
-    <category lang="en">Romance</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p26085_b_s2_ai.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVG</value>
-    </rating>
-    <star-rating system="MPAA">
-      <value>4.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261216193000 -0500" stop="20261216213000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">El invencible</title>
-    <desc lang="en">Un cocinero de televisión es atrapado en una guerra de bandidos, cuando ayuda a un periodista a escapar de un criminal.</desc>
-    <credits>
-      <actor>Jackie Chan</actor>
-      <actor>Richard Norton</actor>
-      <actor>Gabrielle Fitzpatrick</actor>
-    </credits>
-    <date>1997</date>
-    <category lang="en">Movies</category>
-    <category lang="en">Action</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p19823_b_v8_ay.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVG</value>
-    </rating>
-    <star-rating system="MPAA">
-      <value>4.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261216213000 -0500" stop="20261216233000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Me caigo de risa</title>
-    <desc lang="en">Show de improvisación protagonizado por Faisy y su disfuncional familia.</desc>
-    <credits>
-      <actor>Yurem Rojas</actor>
-      <actor>Mariana Echeverría</actor>
-      <actor>Ricardo Margaleff</actor>
-    </credits>
-    <category lang="en">Game Shows</category>
-    <category lang="en">Performing Arts</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p10549957_b_v12_ah.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261216233000 -0500" stop="20261217003000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">La ley y el orden</title>
-    <desc lang="en">Los procesos complejos que originan dilemas legales, éticos y personales entre los detectives y fiscales para determinar la culpabilidad o inocencia de las personas.</desc>
-    <credits>
-      <actor>Hugh Dancy</actor>
-      <actor>Odelya Halevi</actor>
-      <actor>Tony Goldwyn</actor>
-    </credits>
-    <category lang="en">Drama</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p183983_i_h8_aj.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TV14</value>
-    </rating>
-  </programme>
-  <programme start="20261217003000 -0500" stop="20261217010000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Live: Contacto deportivo</title>
-    <desc lang="en">El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">News</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p11530834_b_v12_ae.jpg" />
-    <rating system="MPAA">
-      <value>TV14</value>
-    </rating>
-  </programme>
-  <programme start="20261217010000 -0500" stop="20261217013000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Inova</title>
-    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVPG</value>
-    </rating>
-  </programme>
-  <programme start="20261217013000 -0500" stop="20261217020000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Inova</title>
-    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVPG</value>
-    </rating>
-  </programme>
-  <programme start="20261217020000 -0500" stop="20261217023000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">CV directo</title>
-    <desc lang="en">Venta de productos de todo tipo.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261217023000 -0500" stop="20261217030000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">CV directo</title>
-    <desc lang="en">Venta de productos de todo tipo.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261217030000 -0500" stop="20261217033000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">CV directo</title>
-    <desc lang="en">Venta de productos de todo tipo.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261217033000 -0500" stop="20261217040000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">CV directo</title>
-    <desc lang="en">Venta de productos de todo tipo.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261217040000 -0500" stop="20261217043000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Crónicas</title>
-    <desc lang="en">Historias que hacen historia: una mirada profunda a los sucesos que impactan en la vida diaria de las personas.</desc>
-    <category lang="en">News</category>
-    <category lang="en">Local</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p28785242_b_s2_aa.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TV14</value>
-    </rating>
-  </programme>
-  <programme start="20261217043000 -0500" stop="20261217050000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">CV directo</title>
-    <desc lang="en">Venta de productos de todo tipo.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261217050000 -0500" stop="20261217053000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">CV directo</title>
-    <desc lang="en">Venta de productos de todo tipo.</desc>
-    <category lang="en">Paid Program</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261217053000 -0500" stop="20261217060000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Especial de R.T.C.</title>
-    <desc lang="en">Contenidos audiovisuales en los cuales se abordan temas de interés general para informar, educar y entretener al espectador, con notas, entrevistas, testimonios y algo más.</desc>
-    <category lang="en">Instructional</category>
-    <category lang="en">Performing Arts</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p380178_b_v8_aa.jpg" />
-    <previously-shown />
+  <programme start="20261220230000 -0600" stop="20261221000000 -0600" channel="Canal.TVC.Deportes.mx">
+    <title lang="es">Boxeo Total</title>
   </programme>
   <programme start="20261217060000 -0500" stop="20261217063000 -0500" channel="Canal.5.(XHPNH).mx">
     <title lang="en">Inova</title>
@@ -2077,7 +1744,7 @@ En Vivo</title>
     <desc lang="en">Bely cuida a Beto, un niño juguetón e hiperactivo, y le enseña cosas buenas y positivas. Un espacio donde todos se divierten y aprenden.</desc>
     <category lang="en">Children</category>
     <category lang="en">Performing Arts</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p375787_i_s2_aa.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p375787_b_h10_aa.jpg" />
     <previously-shown />
   </programme>
   <programme start="20261217090000 -0500" stop="20261217093000 -0500" channel="Canal.5.(XHPNH).mx">
@@ -2090,7 +1757,7 @@ En Vivo</title>
     </credits>
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p18367439_i_h8_ab.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p18367439_b_v11_aj.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVY</value>
@@ -2121,7 +1788,7 @@ En Vivo</title>
     </credits>
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p489690_i_s4_ac.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p489690_b_h10_az.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVG</value>
@@ -2185,7 +1852,7 @@ En Vivo</title>
     </credits>
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p184854_b_h8_bf.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p184854_b_v11_be.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVY7</value>
@@ -2422,7 +2089,7 @@ En Vivo</title>
     </credits>
     <category lang="en">Children</category>
     <category lang="en">Animated</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p16230301_i_s2_ae.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p16230301_b_v12_ao.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVG</value>
@@ -2433,7 +2100,7 @@ En Vivo</title>
     <desc lang="en">Bely cuida a Beto, un niño juguetón e hiperactivo, y le enseña cosas buenas y positivas. Un espacio donde todos se divierten y aprenden.</desc>
     <category lang="en">Children</category>
     <category lang="en">Performing Arts</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p375787_i_s2_aa.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p375787_b_h10_aa.jpg" />
     <previously-shown />
   </programme>
   <programme start="20261218090000 -0500" stop="20261218093000 -0500" channel="Canal.5.(XHPNH).mx">
@@ -2446,7 +2113,7 @@ En Vivo</title>
     </credits>
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p18367439_i_h8_ab.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p18367439_b_v11_aj.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVY</value>
@@ -2477,7 +2144,7 @@ En Vivo</title>
     </credits>
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p489690_i_s4_ac.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p489690_b_h10_az.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVG</value>
@@ -2541,49 +2208,13 @@ En Vivo</title>
     </credits>
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p184854_b_h8_bf.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p184854_b_v11_be.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVY7</value>
     </rating>
   </programme>
-  <programme start="20261218163000 -0500" stop="20261218173000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">El Chavo Animado</title>
-    <desc lang="en">Después de más de 30 años de entretenimiento para grandes y pequeños con la serie "El Chavo del 8," Roberto Gómez Bolaños (mejor conocido como "Chespirito"), trae la versión animada de este famoso programa.</desc>
-    <credits>
-      <actor>Jesus Guzmán</actor>
-      <actor>Sebastián Llapur</actor>
-      <actor>Erica Edwards</actor>
-    </credits>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p230487_b_v12_an.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TVY</value>
-    </rating>
-  </programme>
-  <programme start="20261218173000 -0500" stop="20261218193000 -0500" channel="Canal.5.(XHPNH).mx">
-    <title lang="en">Campamento de verano</title>
-    <desc lang="en">Ginny, Nora y Mary pasaban los veranos juntas en un campamento. Cincuenta años después, sus vidas han cambiado mucho, pero aún se necesitan mutuamente. Un reencuentro en un campamento de verano reaviva los sentimientos de la infancia.</desc>
-    <credits>
-      <actor>Diane Keaton</actor>
-      <actor>Kathy Bates</actor>
-      <actor>Alfre Woodard</actor>
-    </credits>
-    <date>2024</date>
-    <category lang="en">Movies</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p27258761_v_v7_af.jpg" />
-    <previously-shown />
-    <rating system="MPAA">
-      <value>TV14</value>
-    </rating>
-    <star-rating system="MPAA">
-      <value>2.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261218193000 -0500" stop="20261218213000 -0500" channel="Canal.5.(XHPNH).mx">
+  <programme start="20261218163000 -0500" stop="20261218185000 -0500" channel="Canal.5.(XHPNH).mx">
     <title lang="en">Un detective en el kinder</title>
     <desc lang="en">John Kimble, un rudo y veterano policía, se hace pasar por profesor de guardería con el fin de atrapar a un peligroso criminal.</desc>
     <credits>
@@ -2603,7 +2234,7 @@ En Vivo</title>
       <value>4.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261218213000 -0500" stop="20261218233000 -0500" channel="Canal.5.(XHPNH).mx">
+  <programme start="20261218185000 -0500" stop="20261218205000 -0500" channel="Canal.5.(XHPNH).mx">
     <title lang="en">Me caigo de risa</title>
     <desc lang="en">Show de improvisación protagonizado por Faisy y su disfuncional familia.</desc>
     <credits>
@@ -2616,7 +2247,16 @@ En Vivo</title>
     <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p10549957_b_v12_ah.jpg" />
     <previously-shown />
   </programme>
-  <programme start="20261218233000 -0500" stop="20261219010000 -0500" channel="Canal.5.(XHPNH).mx">
+  <programme start="20261218205000 -0500" stop="20261218230000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Fútbol Mexicano Femenino Primera División</title>
+    <sub-title lang="en">Monterrey vs. Club América</sub-title>
+    <desc lang="en">Acción de la final de ida del Torneo Apertura 2026. Se repite la final del Clausura 2026. Rayadas busca sacar ventaja en casa.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p14472703_b_v12_ad.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261218230000 -0500" stop="20261219010000 -0500" channel="Canal.5.(XHPNH).mx">
     <title lang="en">Bromas que matan</title>
     <desc lang="en">Chicas populares de una escuela secundaria se apresuran para encubrir una broma pesada que tiene un resultado bastante malo.</desc>
     <credits>
@@ -2777,7 +2417,7 @@ En Vivo</title>
     </credits>
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p22854028_b_s4_as.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p22854028_b_h8_as.jpg" />
     <previously-shown />
     <rating system="MPAA">
       <value>TVY7</value>
@@ -2808,7 +2448,7 @@ En Vivo</title>
       <actor>Barbara Perry</actor>
     </credits>
     <category lang="en">Sitcom</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p506508_b_s3_ab.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p506508_b_v8_aa.jpg" />
     <previously-shown />
   </programme>
   <programme start="20261219130000 -0500" stop="20261219144500 -0500" channel="Canal.5.(XHPNH).mx">
@@ -2897,7 +2537,7 @@ En Vivo</title>
     <category lang="en">Movies</category>
     <category lang="en">Sci-Fi</category>
     <category lang="en">Action</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p16809215_k_h8_ab.jpg" />
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p16809215_v_v12_am.jpg" />
     <previously-shown />
     <star-rating system="MPAA">
       <value>4.0/10</value>
@@ -2980,69 +2620,259 @@ En Vivo</title>
     <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
     <previously-shown />
   </programme>
-  <programme start="20261216013200 -0600" stop="20261216033200 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">The Field Guide To Evil</title>
+  <programme start="20261220053000 -0500" stop="20261220060000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Especial de R.T.C.</title>
+    <desc lang="en">Contenidos audiovisuales en los cuales se abordan temas de interés general para informar, educar y entretener al espectador, con notas, entrevistas, testimonios y algo más.</desc>
+    <category lang="en">Instructional</category>
+    <category lang="en">Performing Arts</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p380178_b_v8_aa.jpg" />
+    <previously-shown />
   </programme>
-  <programme start="20261216033200 -0600" stop="20261216050300 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Hangar</title>
-  </programme>
-  <programme start="20261216050300 -0600" stop="20261216064500 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Los Ojos de mi Madre</title>
-  </programme>
-  <programme start="20261216064500 -0600" stop="20261216083100 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Nunca Me Encontrarás</title>
-  </programme>
-  <programme start="20261216083100 -0600" stop="20261216094000 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">El Gran Despertar</title>
-  </programme>
-  <programme start="20261216094000 -0600" stop="20261216110200 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Robert Renacido</title>
-  </programme>
-  <programme start="20261216110200 -0600" stop="20261216123800 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Double Blind</title>
-  </programme>
-  <programme start="20261216123800 -0600" stop="20261216140700 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Don't Let Them In</title>
-  </programme>
-  <programme start="20261216140700 -0600" stop="20261216154000 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">El Precio Que Pagamos</title>
-  </programme>
-  <programme start="20261216154000 -0600" stop="20261216170900 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Harpoon</title>
-    <desc lang="es">Cuando la novia de Richard (Christopher Gray), Sasha (Emily Tyra) y su mejor amigo, Jonah (Munro Chambers), le dan un arma de lanza para su cumpleaños, él quiere probarla de inmediato. Los tres emprendieron un viaje de un día en un bote, pero las sospechas y los celos pronto comenzaron a tomar ventaja. Y cuando el motor de la embarcación falla sin suministros a bordo, se produce una lucha desesperante por la supervivencia que no guarda los secretos de nadie – ni sangre.</desc>
-    <credits>
-      <director>Rob Grant</director>
-      <actor>Munro Chambers</actor>
-      <actor>Emily Tyra</actor>
-      <actor>Christopher Gray</actor>
-      <composer>Michelle Osis</composer>
-    </credits>
-    <date>2019</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Terror</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/harpoon.jpg" />
-    <rating system="MX">
-      <value>R</value>
+  <programme start="20261220060000 -0500" stop="20261220063000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Crónicas</title>
+    <desc lang="en">Historias que hacen historia: una mirada profunda a los sucesos que impactan en la vida diaria de las personas.</desc>
+    <category lang="en">News</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p28785242_b_s2_aa.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TV14</value>
     </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
+  </programme>
+  <programme start="20261220063000 -0500" stop="20261220070000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">CV directo</title>
+    <desc lang="en">Venta de productos de todo tipo.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261220070000 -0500" stop="20261220075500 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">PJ Masks: Héroes en pijamas</title>
+    <desc lang="en">Connor, Amaya y Greg se ponen sus pijamas y activan sus amuletos animales, que los llevan a ser sus alter egos durante la noche, embarcándose en aventuras de superhéroes llenas de acción.</desc>
+    <credits>
+      <actor>Jacob Ewaniuk</actor>
+      <actor>Kyle Breitkopf</actor>
+      <actor>Addison Holley</actor>
+    </credits>
+    <category lang="en">Animated</category>
+    <category lang="en">Children</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p12115698_b_v12_cb.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVY</value>
+    </rating>
+  </programme>
+  <programme start="20261220075500 -0500" stop="20261220100000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Live: Fútbol LaLiga</title>
+    <sub-title lang="en">Rayo Vallecano vs. Málaga CF</sub-title>
+    <desc lang="en">Jornada 17 de la temporada 2026-27 de LaLiga. Rayo Vallecano se enfrenta a Málaga. Desde el Estadio de Vallecas. La última vez que se enfrentaron estos equipos, el Málaga ganó 2-0 en Segunda División en febrero de 2021.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p3609994_b_v12_cm.jpg" />
+  </programme>
+  <programme start="20261220100000 -0500" stop="20261220113000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">T.U.F.F. Puppy</title>
+    <desc lang="en">El cachorro Dudley es reclutado para proteger su ciudad natal y derrotar a unos agentes de una malvada organización animal.</desc>
+    <credits>
+      <actor>Jerry Trainor</actor>
+      <actor>Grey DeLisle</actor>
+      <actor>Jeff Bennett</actor>
+    </credits>
+    <category lang="en">Animated</category>
+    <category lang="en">Children</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p8277474_b_v12_ad.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVY7</value>
+    </rating>
+  </programme>
+  <programme start="20261220113000 -0500" stop="20261220123000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Las Tortugas Ninja</title>
+    <desc lang="en">Leo, Raph, Mikey y Donnie son tortugas mutantes que han sido entrenadas en el arte del ninjutsu por su sensei rata, el Maestro Splinter. Viven en su guarida en las alcantarillas y emergen para luchar contra los villanos de la ciudad de Nueva York.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p9583989_i_s4_ab.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+  <programme start="20261220123000 -0500" stop="20261220141500 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Una Navidad con Daniel el Travieso</title>
+    <desc lang="en">Un niño (Maxwell Perry Cotton) travieso intenta enseñarle a su vecino (Robert Wagner) el espíritu navideño mientras espera que Santa Claus le regale la bicicleta que desea.</desc>
+    <credits>
+      <actor>Robert Wagner</actor>
+      <actor>Louise Fletcher</actor>
+      <actor>Maxwell Perry Cotton</actor>
+    </credits>
+    <date>2007</date>
+    <category lang="en">Movies</category>
+    <category lang="en">Holidays</category>
+    <category lang="en">Children</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p174053_b_s2_ae.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+  <programme start="20261220141500 -0500" stop="20261220170000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">El Hombre Araña 2</title>
+    <desc lang="en">El atormentado Peter Parker lucha contra un científico siniestro que utiliza sus tentáculos mecánicos con fines destructivos.</desc>
+    <credits>
+      <actor>Tobey Maguire</actor>
+      <actor>Kirsten Dunst</actor>
+      <actor>James Franco</actor>
+    </credits>
+    <date>2004</date>
+    <category lang="en">Movies</category>
+    <category lang="en">Action</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p34442_i_h8_ac.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+    <star-rating system="MPAA">
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261216170900 -0600" stop="20261216184600 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Dark Touch</title>
+  <programme start="20261220170000 -0500" stop="20261220200000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Spider-Man: Sin camino a casa</title>
+    <desc lang="en">Peter Parker recurre al Doctor Strange cuando su identidad sale a la luz, pero un hechizo fallido atrae a villanos de otros universos y lo obliga a comprender qué significa ser un héroe.</desc>
+    <credits>
+      <actor>Tom Holland</actor>
+      <actor>Zendaya</actor>
+      <actor>Benedict Cumberbatch</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="en">Movies</category>
+    <category lang="en">Action</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p19651051_v_v11_ao.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+    <star-rating system="MPAA">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261216184600 -0600" stop="20261216201500 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Central Park Dark</title>
+  <programme start="20261220200000 -0500" stop="20261220224500 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Top Gun: Maverick</title>
+    <desc lang="en">Maverick, quien lleva 30 años de servicio, es ahora instructor de pilotos militares. Una última misión, un sacrificio final, obliga a este maestro de los cielos a enfrentar las heridas abiertas del pasado y sus temores más profundos.</desc>
+    <credits>
+      <actor>Tom Cruise</actor>
+      <actor>Miles Teller</actor>
+      <actor>Jennifer Connelly</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="en">Movies</category>
+    <category lang="en">Action</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p14325539_p_v12_ai.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+    <star-rating system="MPAA">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261216201500 -0600" stop="20261216220200 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Final: Diversión Mortal</title>
+  <programme start="20261220224500 -0500" stop="20261221010000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Proyecto Géminis</title>
+    <desc lang="en">Henry Bogan, un asesino a sueldo, pretende retirarse porque se siente viejo. Sin embargo, hay alguien que no está dispuesto a permitírselo porque tiene la misión de matarlo: un clon suyo más joven, más rápido y más fuerte.</desc>
+    <credits>
+      <actor>Will Smith</actor>
+      <actor>Mary Elizabeth Winstead</actor>
+      <actor>Clive Owen</actor>
+    </credits>
+    <date>2019</date>
+    <category lang="en">Movies</category>
+    <category lang="en">Action</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p15226139_i_h8_ac.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVPG</value>
+    </rating>
+    <star-rating system="MPAA">
+      <value>4.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261216220200 -0600" stop="20261216232800 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Nightmare Symphony</title>
+  <programme start="20261221010000 -0500" stop="20261221013000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Inova</title>
+    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVPG</value>
+    </rating>
   </programme>
-  <programme start="20261216232800 -0600" stop="20261217010600 -0600" channel="Canal.Pánico.mx">
-    <title lang="es">Jack en la Caja Maldita 3: El Ascenso</title>
+  <programme start="20261221013000 -0500" stop="20261221020000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Inova</title>
+    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme start="20261221020000 -0500" stop="20261221023000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Inova</title>
+    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme start="20261221023000 -0500" stop="20261221030000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Inova</title>
+    <desc lang="en">Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p408068_b_v8_ab.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme start="20261221030000 -0500" stop="20261221033000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">CV directo</title>
+    <desc lang="en">Venta de productos de todo tipo.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261221033000 -0500" stop="20261221040000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">CV directo</title>
+    <desc lang="en">Venta de productos de todo tipo.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261221040000 -0500" stop="20261221043000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">Crónicas</title>
+    <desc lang="en">Historias que hacen historia: una mirada profunda a los sucesos que impactan en la vida diaria de las personas.</desc>
+    <category lang="en">News</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p28785242_b_s2_aa.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261221043000 -0500" stop="20261221050000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">CV directo</title>
+    <desc lang="en">Venta de productos de todo tipo.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261221050000 -0500" stop="20261221053000 -0500" channel="Canal.5.(XHPNH).mx">
+    <title lang="en">CV directo</title>
+    <desc lang="en">Venta de productos de todo tipo.</desc>
+    <category lang="en">Paid Program</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p346430_b_v8_aa.jpg" />
+    <previously-shown />
   </programme>
   <programme start="20261217010600 -0600" stop="20261217022900 -0600" channel="Canal.Pánico.mx">
     <title lang="es">Fatal Blackout</title>
@@ -3227,6 +3057,48 @@ En Vivo</title>
   </programme>
   <programme start="20261219234600 -0600" stop="20261220014700 -0600" channel="Canal.Pánico.mx">
     <title lang="es">Criatura</title>
+  </programme>
+  <programme start="20261220014700 -0600" stop="20261220025600 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">El Gran Despertar</title>
+  </programme>
+  <programme start="20261220025600 -0600" stop="20261220044800 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">Masacre Redwood: Aniquilación</title>
+  </programme>
+  <programme start="20261220044800 -0600" stop="20261220063100 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">The Gatehouse</title>
+  </programme>
+  <programme start="20261220063100 -0600" stop="20261220075000 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">The Bloodhound</title>
+  </programme>
+  <programme start="20261220075000 -0600" stop="20261220092700 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">Dark Touch</title>
+  </programme>
+  <programme start="20261220092700 -0600" stop="20261220110300 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">El Campo de la Muerte</title>
+  </programme>
+  <programme start="20261220110300 -0600" stop="20261220124400 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">De la Oscuridad</title>
+  </programme>
+  <programme start="20261220124400 -0600" stop="20261220143000 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">The Incantation</title>
+  </programme>
+  <programme start="20261220143000 -0600" stop="20261220155300 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">La venganza de la niñera</title>
+  </programme>
+  <programme start="20261220155300 -0600" stop="20261220174700 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">Historias Que No te Atreves a Contar</title>
+  </programme>
+  <programme start="20261220174700 -0600" stop="20261220193200 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">Nunca Me Encontrarás</title>
+  </programme>
+  <programme start="20261220193200 -0600" stop="20261220210300 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">Syndrome</title>
+  </programme>
+  <programme start="20261220210300 -0600" stop="20261220230300 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">Te Seguiré Hacia la Oscuridad</title>
+  </programme>
+  <programme start="20261220230300 -0600" stop="20261221004300 -0600" channel="Canal.Pánico.mx">
+    <title lang="es">Firstborn</title>
   </programme>
   <channel id="MLB-LosAngelesAngels.us">
 		<display-name>MLB - Los Angeles Angels</display-name>
